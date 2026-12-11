@@ -1,11 +1,17 @@
 cff-version: 1.2.0
 title: "Universal Intelligence Network: local-first intelligence and an initial offline inference study"
-message: "Cite this research report; update to the verified version DOI after archival."
+message: "Cite the archived historical research report using its version DOI."
 authors:
   - family-names: Masood
     given-names: Saad
     orcid: "https://orcid.org/0009-0005-0796-7198"
 version: "historical-milestone-2026-12-04"
+date-released: 2026-12-12
+doi: "10.5281/zenodo.25108104"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25108103"
+    description: "Concept DOI for all versions"
 repository-code: "https://github.com/saadmasoodalam/uin-public"
 preferred-citation:
   type: report
@@ -14,4 +20,6 @@ preferred-citation:
     - family-names: Masood
       given-names: Saad
       orcid: "https://orcid.org/0009-0005-0796-7198"
-  url: "https://github.com/saadmasoodalam/uin-public"
+  doi: "10.5281/zenodo.25108104"
+  year: 2026
+  url: "https://doi.org/10.5281/zenodo.25108104"

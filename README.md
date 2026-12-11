@@ -1,5 +1,7 @@
 # Universal Intelligence Network (UIN)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25108103.svg)](https://doi.org/10.5281/zenodo.25108103)
+
 Independent research by **Saad Masood** · [ORCID](https://orcid.org/0009-0005-0796-7198)
 
 UIN investigates free, decentralized, human-centered intelligence. Its research objectives include accessible intelligence, voluntary participation, offline operation and distributed collaboration. These are research goals, not claims that every proposed capability has been achieved.
@@ -10,7 +12,7 @@ UIN investigates free, decentralized, human-centered intelligence. Its research 
 
 ## Research status
 
-Development is ongoing. This documentation-only repository does not release the private implementation or establish validated network-scale performance, security, autonomy or learning capability. Read the [historical research report](RESEARCH-REPORT.md), documenting the initial offline inference milestone. No Zenodo DOI has been assigned to this overview.
+Development is ongoing. This documentation-only repository does not release the private implementation or establish validated network-scale performance, security, autonomy or learning capability. Read the [historical research report](RESEARCH-REPORT.md), documenting the initial offline inference milestone. The initial report is archived at [Zenodo](https://doi.org/10.5281/zenodo.25108104).
 
 See [disclosure boundaries](DISCLOSURE.md), [publication plan](PUBLICATION.md) and [citation metadata](CITATION.cff).
 
@@ -22,4 +24,6 @@ Copyright © 2026 Saad Masood. [All rights reserved](LICENSE). No private source
 
 ## Historical research record
 
-[Read the retrospective report](RESEARCH-REPORT.md) — original milestone 2026-12-04. Zenodo archive not yet issued.
+[Read the retrospective report](RESEARCH-REPORT.md) — original milestone 2026-12-04. [Version DOI](https://doi.org/10.5281/zenodo.25108104) · [Concept DOI](https://doi.org/10.5281/zenodo.25108103). Published 12 December 2026.
+
+The initial archive's Zenodo metadata was observed to list CC BY 4.0 despite the intended all-rights-reserved notice. This is a rights discrepancy requiring author correction; the rights statement in this repository does not retroactively revoke rights already granted under the archived license.
