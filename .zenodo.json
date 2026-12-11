@@ -1,17 +1,19 @@
 {
-  "title": "Universal Intelligence Network — Public Research Overview",
+  "title": "Universal Intelligence Network: local-first intelligence and an initial offline inference study",
+  "version": "historical-milestone-2026-12-04",
   "upload_type": "publication",
-  "publication_type": "other",
+  "publication_type": "report",
   "creators": [
     {
       "name": "Masood, Saad",
       "orcid": "0009-0005-0796-7198"
     }
   ],
-  "description": "Public research overview for an ongoing independent research initiative into free, decentralized, human-centered intelligence. The private implementation is not included. Publication requires review and selection of license.",
+  "description": "Historical research retrospective of the 2026-12-04 milestone. This date identifies research activity, not earlier public publication. See the report for scope and limitations. No private implementation is included.",
   "keywords": [
     "Universal Intelligence Network",
-    "decentralized intelligence",
-    "research overview"
-  ]
+    "local inference",
+    "decentralized intelligence"
+  ],
+  "language": "eng"
 }

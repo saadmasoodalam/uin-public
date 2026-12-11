@@ -1,14 +1,15 @@
 cff-version: 1.2.0
-title: "Universal Intelligence Network — Public Research Overview"
-message: "Cite the reviewed public research record once published; this repository currently contains introductory documentation only."
+title: "Universal Intelligence Network: local-first intelligence and an initial offline inference study"
+message: "Cite this research report; update to the verified version DOI after archival."
 authors:
   - family-names: Masood
     given-names: Saad
     orcid: "https://orcid.org/0009-0005-0796-7198"
+version: "historical-milestone-2026-12-04"
 repository-code: "https://github.com/saadmasoodalam/uin-public"
 preferred-citation:
   type: report
-  title: "Universal Intelligence Network — Public Research Overview"
+  title: "Universal Intelligence Network: local-first intelligence and an initial offline inference study"
   authors:
     - family-names: Masood
       given-names: Saad

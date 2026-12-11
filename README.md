@@ -10,7 +10,7 @@ UIN investigates free, decentralized, human-centered intelligence. Its research 
 
 ## Research status
 
-Development is ongoing. This documentation-only repository does not release the private implementation or establish validated network-scale performance, security, autonomy or learning capability. Reviewed research reports will distinguish demonstrated findings from hypotheses and proposed work. No Zenodo DOI has been assigned to this overview.
+Development is ongoing. This documentation-only repository does not release the private implementation or establish validated network-scale performance, security, autonomy or learning capability. Read the [historical research report](RESEARCH-REPORT.md), documenting the initial offline inference milestone. No Zenodo DOI has been assigned to this overview.
 
 See [disclosure boundaries](DISCLOSURE.md), [publication plan](PUBLICATION.md) and [citation metadata](CITATION.cff).
 
@@ -19,3 +19,7 @@ See [disclosure boundaries](DISCLOSURE.md), [publication plan](PUBLICATION.md) a
 [UBL](https://github.com/saadmasoodalam/ubl-public) · [USE](https://github.com/saadmasoodalam/use-public)
 
 All rights reserved unless explicitly licensed. No private source code or license to underlying inventions is provided by this repository.
+
+## Historical research record
+
+[Read the retrospective report](RESEARCH-REPORT.md) — original milestone 2026-12-04. Zenodo archive not yet issued.
