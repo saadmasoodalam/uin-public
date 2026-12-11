@@ -1,0 +1,3 @@
+# Publication plan
+
+Status: initial public communication space; no Zenodo deposit or DOI is asserted. Prepare a public-safe retrospective from verified dated research records, with original research dates distinguished from public release dates. Include scoped results and limitations only after review, preserving unsuccessful findings where approved. Keep private mechanisms and security details out of public artifacts. Obtain owner approval of exact content and license before publishing a tagged release or Zenodo deposit. Use independent version records for subsequent substantive advances. After publication, verify DOI and synchronize citation metadata. No backdating of unpublished work.

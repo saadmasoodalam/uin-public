@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Universal Intelligence Network — Public Research Overview"
+message: "Cite the reviewed public research record once published; this repository currently contains introductory documentation only."
+authors:
+  - family-names: Masood
+    given-names: Saad
+    orcid: "https://orcid.org/0009-0005-0796-7198"
+repository-code: "https://github.com/saadmasoodalam/uin-public"
+preferred-citation:
+  type: report
+  title: "Universal Intelligence Network — Public Research Overview"
+  authors:
+    - family-names: Masood
+      given-names: Saad
+      orcid: "https://orcid.org/0009-0005-0796-7198"
+  url: "https://github.com/saadmasoodalam/uin-public"
