@@ -20,10 +20,10 @@ See [disclosure boundaries](DISCLOSURE.md), [publication plan](PUBLICATION.md) a
 
 [UBL](https://github.com/saadmasoodalam/ubl-public) · [USE](https://github.com/saadmasoodalam/use-public)
 
-Copyright © 2026 Saad Masood. [All rights reserved](LICENSE). No private source code or license to underlying inventions is provided by this repository.
+Copyright © 2026 Saad Masood. [CC BY-NC-ND 4.0 for public research documentation](LICENSE). No private source code or license to underlying inventions is provided by this repository.
 
 ## Historical research record
 
 [Read the retrospective report](RESEARCH-REPORT.md) — original milestone 2026-12-04. [Version DOI](https://doi.org/10.5281/zenodo.25108104) · [Concept DOI](https://doi.org/10.5281/zenodo.25108103). Published 12 December 2026.
 
-The initial archive's Zenodo metadata was observed to list CC BY 4.0 despite the intended all-rights-reserved notice. This is a rights discrepancy requiring author correction; the rights statement in this repository does not retroactively revoke rights already granted under the archived license.
+The author confirmed correction of the displayed Zenodo license to CC BY-NC-ND 4.0 on 12 December 2026 (screenshot). This does not retroactively revoke any valid rights granted during the earlier CC BY 4.0 listing.

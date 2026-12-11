@@ -2,7 +2,7 @@
 
 **Saad Masood** · [ORCID 0009-0005-0796-7198](https://orcid.org/0009-0005-0796-7198)
 
-Historical research milestone: **2026-12-04**. Retrospective public report, prepared 12 December 2026 (Asia/Karachi). The historical date is not the first public publication date. No DOI is assigned yet.
+Historical research milestone: **2026-12-04**. Retrospective public report, prepared 12 December 2026 (Asia/Karachi). The historical date is not the first public publication date. Archived report: https://doi.org/10.5281/zenodo.25108104.
 
 ## Abstract
 
@@ -35,4 +35,4 @@ This establishes only a limited local-inference feasibility result, not a distri
 
 [Public research discussions](https://github.com/saadmasoodalam/uin-public/discussions) · Confidential inquiries: dadastore.co@gmail.com.
 
-All rights reserved unless expressly licensed. No confidential implementation or invention rights are granted. Not independently peer reviewed.
+Copyright © 2026 Saad Masood. Published research documentation is licensed under CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). All rights not expressly granted are reserved. Confidential implementations, unpublished research and patent rights are not licensed. Third-party materials retain their applicable licenses. Not independently peer reviewed.

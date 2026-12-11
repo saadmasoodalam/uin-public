@@ -12,6 +12,7 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25108103"
     description: "Concept DOI for all versions"
+license: CC-BY-NC-ND-4.0
 repository-code: "https://github.com/saadmasoodalam/uin-public"
 preferred-citation:
   type: report
