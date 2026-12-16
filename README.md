@@ -6,6 +6,10 @@ Independent research by **Saad Masood** · [ORCID](https://orcid.org/0009-0005-0
 
 UIN investigates free, decentralized, human-centered intelligence. Its research objectives include accessible intelligence, voluntary participation, offline operation and distributed collaboration. These are research goals, not claims that every proposed capability has been achieved.
 
+## Support independent research
+
+If you find this work useful, you can [support Saad Masood's independent research on Patreon](https://www.patreon.com/cw/SaadMasoodAlam). Voluntary contributions help sustain development, computing resources, testing and research publication. Existing public research remains accessible; support does not confer ownership, decision-making authority or access to private intellectual property.
+
 ## Participate
 
 [GitHub Discussions](https://github.com/saadmasoodalam/uin-public/discussions) is the primary channel for constructive criticism, research questions, prior art and collaboration proposals. For confidential inquiries, see [CONTACT.md](CONTACT.md).
